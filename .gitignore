@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+.coverage_artifacts
+.coverage_cache
+.coverage_contracts
+
+# Build artifacts
+.next/
+out/
+build/
+dist/
+artifacts/
+cache/
+types/
+deployments/
+fhevmTemp/
+
+# Production
+*.pem
+
+# Misc
+.DS_Store
+*.log
+*.tsbuildinfo
+.pnp.*
+coverage.json
+pnpm-lock.yaml
+yarn.lock
+
+# Environment files
+.env
+.env*.local
+*.env
+
+# IDE and editor files
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Sensitive files
+*.key
+*.pem
+secrets/
+.secrets
+
+# Vercel
+.vercel
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
